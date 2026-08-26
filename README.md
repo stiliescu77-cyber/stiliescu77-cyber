@@ -1,6 +1,6 @@
 # Hi, I'm Ștefan Iliescu 👋
 
-## Lead Data Engineer
+## Senior Software Engineer
 
 I design and build production-grade data platforms and pipelines that turn raw
 data into trusted, analytics-ready datasets. Experienced in batch and real-time
